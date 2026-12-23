@@ -1,0 +1,1 @@
+{"framework":"vite","rewrites":[{"source":"/stock/:path*","destination":"https://api.openverse.org/v1/:path*"}]}
